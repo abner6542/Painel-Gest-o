@@ -1,3 +1,5 @@
+import type React from 'react';
+
 export enum ResourceType {
   Script = 'Script',
   Planilha = 'Planilha',
@@ -23,7 +25,8 @@ export interface Category {
   id: string;
   name: string;
   description: string;
-  icon: JSX.Element;
+  // Fix: Use React.ReactNode for the icon type to resolve the JSX namespace error.
+  icon: React.ReactNode;
   sae: ResourceItem[];
   sas: ResourceItem[];
 }

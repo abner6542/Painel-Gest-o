@@ -69,11 +69,11 @@ export const CATEGORIES: Category[] = [
     description: "Ferramentas e relatórios para o processo de recebimento.",
     icon: icons.Recebimento,
     sas: [
-      { id: 'sas-rep-5', title: "Report Recebimento", description: "Relatório de recebimento de materiais SAS.", link: "https://lookerstudio.google.com/u/0/reporting/d2002000-b223-44a2-84b5-b7ab0189810e/page/page_12345", type: ResourceType.Relatorio },
+      { id: 'sas-rep-5', title: "Report Recebimento", description: "Dashboard de recebimento de materiais SAS.", link: "https://lookerstudio.google.com/u/0/reporting/d2002000-b223-44a2-84b5-b7ab0189810e/page/page_12345", type: ResourceType.Dashboard },
       { id: 'sas-rep-9', title: "Base Recebimento", description: "Base de dados completa do recebimento SAS.", link: "https://docs.google.com/spreadsheets/d/1dtlhi2hiHS8aaDZtz4nxf825fmGHJQhimnx6ageKRj8/edit?gid=854758155#gid=854758155", type: ResourceType.Planilha },
     ],
     sae: [
-      { id: 'sae-rep-6', title: "Report Recebimento", description: "Relatório de recebimento de materiais SAE.", link: "https://lookerstudio.google.com/u/0/reporting/b651e96c-c9ad-4f0a-9bd3-ac03a4b25569/page/page_12345", type: ResourceType.Relatorio },
+      { id: 'sae-rep-6', title: "Report Recebimento", description: "Dashboard de recebimento de materiais SAE.", link: "https://lookerstudio.google.com/u/0/reporting/b651e96c-c9ad-4f0a-9bd3-ac03a4b25569/page/page_12345", type: ResourceType.Dashboard },
       { id: 'sae-rep-7', title: "Base Recebimento", description: "Base de dados completa do recebimento SAE.", link: "https://docs.google.com/spreadsheets/d/1zXHtvQZwJM_CxShqWzSRRi8aTGIayTN2FdL98ERh6GM/edit?gid=854758155#gid=854758155", type: ResourceType.Planilha },
     ]
   },
@@ -83,10 +83,12 @@ export const CATEGORIES: Category[] = [
     description: "Ferramentas para gestão de devoluções.",
     icon: icons.Devolucao,
     sas: [
-      { id: 'ges-4', title: "Acompanhamento Devolução", description: "Ferramenta para acompanhamento de devoluções.", link: "https://script.google.com/a/macros/arcoeducacao.com.br/s/AKfycbzgAh85MxljMSvgAlDGB3XVHkWcj2-k188zDOtaRt7JbWld6kFLtfJFqeJ6hER2vw9i1A/exec", type: ResourceType.Ferramenta },
+      { id: 'dev-sas-dash-1', title: "Acompanhamento Devolução SAS", description: "Dashboard de acompanhamento de devoluções SAS.", link: "https://lookerstudio.google.com/reporting/46b6bb2a-8377-42a6-88e1-59017586bd25", type: ResourceType.Dashboard },
+      { id: 'dev-sas-planilha-1', title: "Base Devolução SAS", description: "Planilha com a base de dados de devoluções SAS.", link: "https://docs.google.com/spreadsheets/d/1wJXUZDyPdjVNHZIx0j0ZIB-tI9MpthLLLiL_sth1pEI/edit?gid=1328020650#gid=1328020650", type: ResourceType.Planilha },
     ],
     sae: [
-      { id: 'ges-4-sae', title: "Acompanhamento Devolução", description: "Ferramenta para acompanhamento de devoluções.", link: "https://script.google.com/a/macros/arcoeducacao.com.br/s/AKfycbzgAh85MxljMSvgAlDGB3XVHkWcj2-k188zDOtaRt7JbWld6kFLtfJFqeJ6hER2vw9i1A/exec", type: ResourceType.Ferramenta },
+      { id: 'dev-sae-dash-1', title: "Acompanhamento Devolução SAE", description: "Dashboard de acompanhamento de devoluções SAE.", link: "https://lookerstudio.google.com/reporting/9b7ff014-b514-41de-acf7-0619e25c155f", type: ResourceType.Dashboard },
+      { id: 'dev-sae-planilha-1', title: "Base Devolução SAE", description: "Planilha com a base de dados de devoluções SAE.", link: "https://docs.google.com/spreadsheets/d/1wJXUZDyPdjVNHZIx0j0ZIB-tI9MpthLLLiL_sth1pEI/edit?gid=1328020650#gid=1328020650", type: ResourceType.Planilha },
     ]
   },
   {
@@ -95,12 +97,13 @@ export const CATEGORIES: Category[] = [
     description: "Ferramentas para controle e gestão da qualidade.",
     icon: icons.Qualidade,
     sas: [
-      { id: 'sas-rep-6', title: "Reclamações", description: "Dashboard de reclamações de clientes SAS.", link: "https://lookerstudio.google.com/u/0/reporting/98848936-dcd5-4ba3-b567-5d2b7723548b/page/page_12345", type: ResourceType.Dashboard },
+      { id: 'sas-rep-6', title: "Reclamações", description: "Dashboard de reclamações de clientes SAS.", link: "dashboards", type: ResourceType.Dashboard },
+      { id: 'sas-avarias-1', title: "Avarias SAS", description: "Relatório de avarias de materiais SAS.", link: "https://docs.google.com/spreadsheets/d/17sUbGtqY5iBElDar_K-3u3_VS0RlUPAp0PuuT7Dv0eE/edit?gid=737987169#gid=737987169", type: ResourceType.Planilha },
       { id: 'inv-1', title: "QLOG Inspeção", description: "Ferramenta para inspeção de qualidade no recebimento.", link: "https://script.google.com/a/macros/arcoeducacao.com.br/s/AKfycbzQv4ZYUbU8xy6bqqWf3MkHEdOtbC8ujfYsWx-GMbHHmtD4xt92ub7BCJDrsnP7nCMM/exec", type: ResourceType.Ferramenta },
       { id: 'inv-2', title: "Etiqueta SAS", description: "Gerador de etiquetas de inventário para SAS.", link: "https://script.google.com/a/macros/arcoeducacao.com.br/s/AKfycbzwtLpRov-bBJ8Y8sJNA_NJz_vZRtZhZS7eZoWFBKaKdjLR02l9nC9NY4CopKDNAXjV/exec", type: ResourceType.Ferramenta },
     ],
     sae: [
-      { id: 'sae-rep-5', title: "Reclamações", description: "Dashboard de reclamações de clientes SAE.", link: "https://lookerstudio.google.com/u/0/reporting/6b6b56c8-faeb-4196-a998-396c9beca958/page/page_12345", type: ResourceType.Dashboard },
+      { id: 'sae-rep-5', title: "Reclamações", description: "Dashboard de reclamações de clientes SAE.", link: "dashboards", type: ResourceType.Dashboard },
       { id: 'inv-1-sae', title: "QLOG Inspeção", description: "Ferramenta para inspeção de qualidade no recebimento.", link: "https://script.google.com/a/macros/arcoeducacao.com.br/s/AKfycbzQv4ZYUbU8xy6bqqWf3MkHEdOtbC8ujfYsWx-GMbHHmtD4xt92ub7BCJDrsnP7nCMM/exec", type: ResourceType.Ferramenta },
       { id: 'inv-3', title: "Etiqueta SAE", description: "Gerador de etiquetas de inventário para SAE.", link: "https://script.google.com/a/macros/arcoeducacao.com.br/s/AKfycbxIz9xoPTOVTyBSFJtQavNtu8105RAr2NObUDCWtdRuiYLm55Owc39HUBgitYCb9wfAvw/exec", type: ResourceType.Ferramenta },
     ]
@@ -137,11 +140,11 @@ export const CATEGORIES: Category[] = [
     icon: icons.Suporte,
     sas: [
       { id: 'sup-6', title: "Incompatibilidade de SKUS", description: "Verificação de incompatibilidade de SKUs.", link: "https://sites.google.com/arcoeducacao.com.br/bosas/in%C3%ADcio", type: ResourceType.Ferramenta },
-      { id: 'sas-rep-8', title: "Controle de Incompatibilidade", description: "Relatório de controle de incompatibilidades SAS.", link: "https://lookerstudio.google.com/u/0/reporting/cb2ec5e7-8586-4dcb-9d61-c0817cb0f669/page/page_12345", type: ResourceType.Relatorio },
-      { id: 'sas-rep-1', title: "Auditoria de Clientes Críticos", description: "Relatório de auditoria de clientes críticos SAS.", link: "https://lookerstudio.google.com/u/0/reporting/b0ab7f7e-4231-47a2-910d-289a6c7e1186/page/page_12345", type: ResourceType.Relatorio },
+      { id: 'sas-rep-8', title: "Controle de Incompatibilidade", description: "Relatório de controle de incompatibilidades SAS.", link: "dashboards", type: ResourceType.Relatorio },
+      { id: 'sas-rep-1', title: "Auditoria de Clientes Críticos", description: "Relatório de auditoria de clientes críticos SAS.", link: "dashboards", type: ResourceType.Relatorio },
     ],
     sae: [
-      { id: 'sae-rep-1', title: "Auditoria de Clientes Críticos", description: "Relatório de auditoria de clientes críticos SAE.", link: "https://lookerstudio.google.com/u/0/reporting/0fe5a901-1d41-40ae-b1d8-ee200ca493d7/page/page_12345", type: ResourceType.Relatorio },
+      { id: 'sae-rep-1', title: "Auditoria de Clientes Críticos", description: "Relatório de auditoria de clientes críticos SAE.", link: "dashboards", type: ResourceType.Relatorio },
     ]
   },
   {
@@ -190,11 +193,11 @@ export const CATEGORIES: Category[] = [
     description: "Dashboards e ferramentas para gestão estratégica.",
     icon: icons.Gestao,
     sas: [
-      { id: 'ges-2', title: "Acompanhamento SAS", description: "Dashboard de acompanhamento de operações SAS.", link: "https://lookerstudio.google.com/u/0/reporting/a4bce10f-4d9f-4345-bbc6-53b93cba1496/page/IzwJF", type: ResourceType.Dashboard },
+      { id: 'ges-2', title: "Acompanhamento SAS", description: "Dashboard de acompanhamento de operações SAS.", link: "dashboards", type: ResourceType.Dashboard },
       { id: 'ges-8', title: "Descarte 2025 - SAS", description: "Ferramenta para gestão do descarte de materiais SAS.", link: "https://script.google.com/a/macros/arcoeducacao.com.br/s/AKfycbygFAsxTqY6Q_qd5jqVNUSOF40f2O6Lg0VJVmAowMH5ak-Fv4Nimxiac6UOtjlS6PiH/exec", type: ResourceType.Ferramenta },
     ],
     sae: [
-      { id: 'ges-5', title: "Acompanhamento SAE", description: "Dashboard de acompanhamento de operações SAE.", link: "https://lookerstudio.google.com/u/0/reporting/2e6f9e55-2784-4984-885f-04504fe7a963/page/IzwJF", type: ResourceType.Dashboard },
+      { id: 'ges-5', title: "Acompanhamento SAE", description: "Dashboard de acompanhamento de operações SAE.", link: "dashboards", type: ResourceType.Dashboard },
     ]
   }
 ];

@@ -11,7 +11,7 @@ interface SidebarProps {
 export const Sidebar: React.FC<SidebarProps> = ({ categories, selectedCategory, onSelectCategory }) => {
   return (
     <div className="hidden md:flex flex-col w-64 bg-primary text-white">
-      <nav className="flex-1 px-2 py-6 space-y-2">
+      <nav className="flex-1 px-2 py-6 space-y-2 overflow-y-auto sidebar-nav">
         {categories.map((category) => (
           <button
             key={category.id}
